@@ -10,12 +10,15 @@ pub(crate) mod components;
 pub mod ops;
 #[cfg(feature = "parse")]
 mod parse;
+/// Rocq language translation utilities and data structures.
+pub mod rocq;
 
 pub use builder::{BuilderError, CircuitBuilder};
 pub use circuit::{Circuit, CircuitError};
 #[doc(hidden)]
 pub use components::{Feed, Node, Sink};
 pub use components::{Gate, GateType};
+pub use rocq::{RocqCircuit, RocqGate};
 
 #[doc(hidden)]
 pub use itybity;
